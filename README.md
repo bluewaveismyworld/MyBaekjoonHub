@@ -58,4 +58,4 @@
 <sub>자동 갱신 · GitHub Actions</sub>
 
 
-<!-- generated-at: 2026-12-24T15:08:38+09:00 -->
+<!-- generated-at: 2026-12-25T15:03:35+09:00 -->
